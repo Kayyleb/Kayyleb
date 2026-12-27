@@ -1,4 +1,4 @@
-# Kayleb Cook
+# Kayleb Cook -- Software Engineer
 
 - Student at Oregon Tech
 - Software Engineer at Harmonee AI

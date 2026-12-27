@@ -3,6 +3,7 @@
 - Student at Oregon Tech
 - Software Engineer at Harmonee AI
 
+My FOUR Cats: 
 ```text
    /\_/\            /\_/\            /\_/\            /\_/\
   ( o.o )          ( @.@ )          ( =.= )          ( ^.^ )
